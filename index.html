@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cesta de Ingredientes para Sushi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app">
+        <div class="topo">
+            <div class="menu-superior">
+                <button onclick="alert('Sobre a loja: Descubra a SushiCesta Premium! Somos apaixonados por culinária japonesa e dedicados a levar até você os ingredientes mais frescos e autênticos para que você possa criar sushis e sashimis deliciosos no conforto da sua casa. Nossa missão é simplificar sua experiência culinária, oferecendo cestas cuidadosamente selecionadas com produtos de alta qualidade, desde o arroz perfeito até os peixes mais frescos e os acompanhamentos ideais. Com a SushiCesta, a arte de fazer sushi está ao seu alcance!')">Sobre a Loja</button>
+                <button onclick="alert('Categoria: Ingredientes essenciais para sushi!')">Ingredientes</button>
+                <button onclick="window.location.href='carrinho.html'">Ver Carrinho</button>
+            </div>
+            <img src="https://www.rbsdirect.com.br/imagesrc/25651784.jpg?w=700" alt="Barca de Sushi">
+        </div>
+        <div class="conteudo">
+            <h2>Cesta Premium de Ingredientes para Sushi</h2>
+            <div class="info-loja">
+                <img src="sushicesta_logo.png" alt="Logo da loja">
+                <span>SushiCesta Premium</span>
+            </div>
+            <p class="descricao">Uma cesta completa com todos os ingredientes premium e essenciais para preparar um sushi delicioso e autêntico em casa! Na SushiCesta Premium, garantimos a qualidade e o frescor de cada item, para que sua experiência culinária seja inesquecível. Desfrute da arte de fazer sushi com os melhores produtos!</p>
+            <p class="preco">R$ 120,00</p>
+            <button class="botao-comprar" onclick="comprarTodos()">Comprar Cesta Completa</button>
+
+            <p class="titulo-itens">Selecione os Ingredientes Desejados</p>
+            <ul class="lista-itens">
+                <li>
+                    <img src="arroz_sushi_premium.png" alt="Arroz para Sushi">
+                    <span>Arroz para Sushi Premium</span>
+                    <button onclick="selecionarItem('Arroz para Sushi Premium', 15.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="salmao_fresco.png" alt="Salmão Fresco">
+                    <span>Salmão Fresco (300g)</span>
+                    <button onclick="selecionarItem('Salmão Fresco (300g)', 35.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="alga_nori.png" alt="Alga Nori">
+                    <span>Alga Nori Premium (10 folhas)</span>
+                    <button onclick="selecionarItem('Alga Nori Premium (10 folhas)', 8.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="vinagre_arroz.png" alt="Vinagre de Arroz">
+                    <span>Vinagre de Arroz Japonês</span>
+                    <button onclick="selecionarItem('Vinagre de Arroz Japonês', 12.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="gengibre_conserva.png" alt="Gengibre">
+                    <span>Gengibre em Conserva</span>
+                    <button onclick="selecionarItem('Gengibre em Conserva', 6.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="wasabi_autentico.png" alt="Wasabi">
+                    <span>Wasabi Autêntico</span>
+                    <button onclick="selecionarItem('Wasabi Autêntico', 18.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="atum_fresco.png" alt="Atum Fresco">
+                    <span>Atum Fresco (250g)</span>
+                    <button onclick="selecionarItem('Atum Fresco (250g)', 42.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="shoyu_premium.png" alt="Shoyu Premium">
+                    <span>Shoyu Premium</span>
+                    <button onclick="selecionarItem('Shoyu Premium', 14.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="pepino_japones.png" alt="Pepino Japonês">
+                    <span>Pepino Japonês</span>
+                    <button onclick="selecionarItem('Pepino Japonês', 5.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="abacate_maduro.png" alt="Abacate">
+                    <span>Abacate Maduro</span>
+                    <button onclick="selecionarItem('Abacate Maduro', 8.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="cream_cheese.png" alt="Cream Cheese">
+                    <span>Cream Cheese</span>
+                    <button onclick="selecionarItem('Cream Cheese', 10.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="gergelim_torrado.png" alt="Gergelim">
+                    <span>Gergelim Torrado</span>
+                    <button onclick="selecionarItem('Gergelim Torrado', 7.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="cebolinha_verde.png" alt="Cebolinha">
+                    <span>Cebolinha Verde</span>
+                    <button onclick="selecionarItem('Cebolinha Verde', 4.00)">Selecionar</button>
+                </li>
+                <li>
+                    <img src="farinha_tempura.png" alt="Farinha Tempura">
+                    <span>Farinha para Tempura</span>
+                    <button onclick="selecionarItem('Farinha para Tempura', 9.00)">Selecionar</button>
+                </li>
+            </ul>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="botao-comprar" onclick="comprarSelecionados()">Comprar Itens Selecionados</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Array para armazenar os itens selecionados
+        let itensSelecionados = [];
+
+        function selecionarItem(nome, preco) {
+            // Procura o botão que chamou a função
+            const buttons = document.querySelectorAll('.lista-itens button');
+            buttons.forEach(btn => {
+                const itemSpan = btn.parentElement.querySelector('span');
+                if (itemSpan && itemSpan.textContent === nome) {
+                    // Verifica se já está selecionado
+                    let box = btn.parentElement.querySelector('.selecionado-box');
+                    if (!box) {
+                        // Cria a caixa de selecionado
+                        box = document.createElement('span');
+                        box.className = 'selecionado-box';
+                        box.textContent = '✓ Selecionado!';
+                        btn.parentElement.appendChild(box);
+                        
+                        // Adiciona o item ao array
+                        itensSelecionados.push({ nome: nome, preco: preco });
+                        
+                        // Muda o texto do botão
+                        btn.textContent = 'Remover';
+                        btn.onclick = () => removerItem(nome, preco);
+                    }
+                }
+            });
+        }
+
+        function removerItem(nome, preco) {
+            // Procura o botão que chamou a função
+            const buttons = document.querySelectorAll('.lista-itens button');
+            buttons.forEach(btn => {
+                const itemSpan = btn.parentElement.querySelector('span');
+                if (itemSpan && itemSpan.textContent === nome) {
+                    // Remove a caixa de selecionado
+                    const box = btn.parentElement.querySelector('.selecionado-box');
+                    if (box) {
+                        box.remove();
+                    }
+                    
+                    // Remove o item do array
+                    itensSelecionados = itensSelecionados.filter(item => item.nome !== nome);
+                    
+                    // Restaura o botão
+                    btn.textContent = 'Selecionar';
+                    btn.onclick = () => selecionarItem(nome, preco);
+                }
+            });
+        }
+
+        function comprarSelecionados() {
+            if (itensSelecionados.length === 0) {
+                alert('Por favor, selecione pelo menos um item antes de comprar!');
+                return;
+            }
+            
+            // Armazena os produtos selecionados no localStorage
+            localStorage.setItem("produtos", JSON.stringify(itensSelecionados));
+            window.location.href = "carrinho.html";
+        }
+
+        function comprarTodos() {
+            // Lista de todos os produtos com preços
+            const todosProdutos = [
+                { nome: "Arroz para Sushi Premium", preco: 15.00 },
+                { nome: "Salmão Fresco (300g)", preco: 35.00 },
+                { nome: "Alga Nori Premium (10 folhas)", preco: 8.00 },
+                { nome: "Vinagre de Arroz Japonês", preco: 12.00 },
+                { nome: "Gengibre em Conserva", preco: 6.00 },
+                { nome: "Wasabi Autêntico", preco: 18.00 },
+                { nome: "Atum Fresco (250g)", preco: 42.00 },
+                { nome: "Shoyu Premium", preco: 14.00 },
+                { nome: "Pepino Japonês", preco: 5.00 },
+                { nome: "Abacate Maduro", preco: 8.00 },
+                { nome: "Cream Cheese", preco: 10.00 },
+                { nome: "Gergelim Torrado", preco: 7.00 },
+                { nome: "Cebolinha Verde", preco: 4.00 },
+                { nome: "Farinha para Tempura", preco: 9.00 }
+            ];
+
+            // Armazena todos os produtos no localStorage
+            localStorage.setItem("produtos", JSON.stringify(todosProdutos));
+            window.location.href = "carrinho.html";
+        }
+    </script>
+
+</body>
+
+</html>
+
